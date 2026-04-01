@@ -1,0 +1,6 @@
+# Dotfile Sync Manager - Requirements
+# No external dependencies required.
+# This project uses only Python 3.6+ standard library modules.
+#
+# Python version: 3.6+
+# External tools: git (2.0+)
