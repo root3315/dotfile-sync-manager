@@ -337,7 +337,6 @@ class DotfileManager:
     def restore(self, dotfile_path: str, commit_ref: str = "HEAD"):
         """Restore a dotfile from a specific git commit."""
         repo_file = os.path.join(self.base_dir, dotfile_path)
-        run_command(["git", "show", f"{commit_ref}:{dotfile_path}"], cwd=self.base_dir)
         result = run_command(
             ["git", "show", f"{commit_ref}:{dotfile_path}"],
             cwd=self.base_dir, check=False,
